@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dine With Indhu</title>
+   <link rel="stylesheet" href="video/download1.jpeg" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
+    <title>Bootstrap Example</title>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+   <style>
+      
+       h1{
+        
+         font-size: 68px;
+         color:whitesmoke;
+         font-family: 'georgia', serif;
+         text-align: center;
+         margin-top: 1 0px;
+         text-shadow: 4px 4px 5px red ;
+       }
+       h2{
+         font-size: 48px;
+         color:chocolate;
+         font-family: 'georgia', serif;
+         text-align: center;
+         /* margin-top: 20px; */
+         text-shadow: 4px 4px 5px gold;
+       }
+       .header{
+        min-height: 100vh;
+        background:url(bg.jpeg)center/cover no-repeat fixed;
+        background-color: rgba(10, 10, 10, 0.6);
+       }
+        .logo{
+          font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+          font-size: 30px;
+          padding: 10px;
+          justify-content: space-around;
+          margin: 20px;
+        }
+        li a {
+         text-decoration: none;
+         color:chartreuse;
+        }
+        li a:hover{
+          color: aliceblue ;
+        }
+        li{
+          list-style-type: none;
+          
+        }
+        .btn{
+          display: flex;
+          justify-content: center;
+          height:50px;
+          font-size: 40px;
+          border-radius: 30px;     
+          
+      }
+        .feature{
+           display: flex;
+             flex-direction: column;
+             flex-direction: column-reverse;
+             flex-direction: row;
+             flex-wrap: wrap;
+             align-items: center;
+             justify-content: space-evenly;
+            border: 3px solid orange;
+            border-bottom: 25px solid orange;
+            
+            } 
+
+        h3{
+          font-size: 30px;
+          color: orangered;
+        }
+        .feature:hover{
+          box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+          color
+          :orange ;
+          fill: rosybrown;
+          transform: translateY(-15px);
+        }
+       .gif{
+        background: linear-gradient(to right, #00c6ff, #0072ff);
+       }
+       .video{
+        width: 100%;
+        max-width: 800px;
+        display: block;
+        margin: 0 auto;
+        border-radius: 10px;
+        padding-bottom: 50px;
+        border-bottom: 30px;
+       }
+       .img{
+        text-align: center;
+        padding: 20px 0;
+        width: 85vw;
+        margin: 0 auto;
+        max-width: 1170;
+       }
+       .info{
+        max-width: 800px;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        font-size: 20px;
+       }
+      .catagories{
+        width: 100%;
+      }
+       .food-title{
+        text-align: center;
+        font-size: 30px;
+        color: orangered;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+       }
+       .food-price{
+        text-align: center;
+        font-size: 25px;
+        color: yellowgreen;
+
+       }
+       button{
+        background: linear-gradient(to right, #6a11cb, #2575fc);
+        color: white;
+        border: none;
+        padding: 17px 8px;
+        font-size: 16px;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: 0.3s ease;
+        box-shadow: 0 5px 15px blueviolet;
+        text-decoration: none;
+       }
+       button:hover{
+       background: linear-gradient(to right, #2575fc, #6a11cb);
+        transform: scale(1.05);
+       }
+       img:hover{
+        transition: 
+        0.3s ease;
+        transform: scale(1.09);
+
+       }
+       #categories{
+                background: linear-gradient(130deg, #c2e9fb, #79dfda, #d4fc79);
+
+       }
+       .boot{
+        background: linear-gradient(90deg, #f093fb, #f5576c);
+       } input{
+            margin: 2px;
+            border-color:rgb(197, 142, 171);
+            border-radius: 30px;
+            color:black;
+            text-align: center;
+        }
+        input:hover{
+            background-color: aqua;
+        }
+        input:focus{
+            background-color:bisque;
+        }
+        #inp1{
+            margin-left: 38px;
+            padding: 8px;
+        }
+        #inp2{
+            margin-left: 12px;
+                        padding: 8px;
+
+        }
+        #inp3{
+            margin-left: 36px;
+                        padding: 8px;
+
+        }
+        #inp4{
+            margin-left: 50px;
+                        padding: 8px;
+
+        }
+        #inp5{
+            margin-left: 16px;
+                        padding: 8px;
+
+        }
+        #inp6{
+            margin-left: 18px;
+                        padding: 8px;
+
+        }
+        #inp7{
+                        padding: 8px;
+
+        }
+       
+        form{
+          background: linear-gradient(45deg, #f6fcbf, #e0c3fc);
+        }
+        .checklist{
+                    background: linear-gradient(45deg, #f6fcbf, #e0c3fc);
+
+        }
+        .contact{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+       @media screen and (max-width:700px){
+        .feature{
+           align-items: center; 
+            flex-wrap: wrap;
+           display:flex;
+             flex-direction:column;
+             justify-content: space-evenly;
+             background: linear-gradient(125deg, #4b1248, #f0c27b);
+        } 
+        .video{
+          width: 90%;
+          height: auto;
+        }
+        .img img{
+          text-align: center;
+          display: block;
+           height: auto;
+        max-width: 100%;
+        }
+       }
+        
+   </style> 
+</head>
+<body> 
+  <header class="header">
+    <div class="banner">
+      <section id="home"></section>
+   <h1>DINE WITH INDHU</h1>
+   <h2>Welcome to our Restaurent</h2>
+   </div>
+   </div>
+   <div class="btn">
+   <button type="button">View More</button>
+   </div>
+   <div class="logo">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#categories">Categories</a></li>
+    <li><a href="#service">Our Service</a></li>
+    <li><a href="#checklist">Checklist</a></li>
+   <li> <a href="#feedback">Feedback</a></li>
+    <li><a href="#contact">Contact Us</a></li>
+   </div>
+</header>
+<div class="feature">
+  <div class="love">
+  <h3>Made With Love</h3>
+  <img src="love.jpeg" alt="" width="200px">
+  <p>discover heartfelt hospilality in our cozy,
+    loving accommandation</p>
+</div>
+  <div class="taste">
+  <h3>Taste</h3>
+  <img src="taste.jpeg" alt="" width="200px">
+  <p>savor the love in every bite of our exquisite,crafted cuision</p>
+</div>
+  <div class="energy">
+  <h3>Energy</h3>
+  <img src="energy.png" alt="" width="200px">
+<p>Feel the vibrant energy and warmth in our welcoming, lively atmosphere.</p></div>
+  <div class="family">
+    
+  <h3>Family Recipe</h3>
+  <img src="recipe.jpeg" alt="" width="200px">
+<p>Enjoy our family recipes, loving created for a taste of tradition.</p></div>
+</div>
+<div class="gif">
+<h2><i> Enjoy your Delicious Meal</i></h2>
+ <center><video src="https://www.shutterstock.com/shutterstock/videos/1110269927/preview/stock-footage-close-up-of-a-chef-preparing-a-burger-tasty-beef-patty-being-grilled-on-a-barbeque-grill-flipping.webm"
+      class="video"
+  width="800"
+      controls
+      autoplay
+      muted
+      loop>
+      </video>
+      </div>
+      
+      <section id="about">
+        <div class="img">
+          <img src="about.jpeg" alt="" width="500px">
+          <h2>About Us</h2>
+          <h3><b>Dine With Indh</b>u</h3>
+          <div class="info">
+            <P>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquam, consequatur officiis aspernatur nisi eaque nam blanditiis aut laudantium rerum quo. Ducimus at reiciendis dolores non eveniet ex fugiat aliquid praesentium?</P>
+          </div>
+          <button type="button"> <a href="#home">Home</a></button>
+        </div>
+     </section>
+     <section id="categories">
+      <div class="product">
+        <h2>Catagories</h2>
+        <h3>Our Recipies</h3>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iste voluptas amet odio, repellendus ad sed quis sequi, eligendi reprehenderit laboriosam, blanditiis veritatis repellat velit accusamus doloremque suscipit impedit consequuntur nobis.</p>
+        <center><img src="g.jpeg" alt="" class="food-img" width="300px">
+        <h4 class="food-title">Grill chicken</h4>
+        <h4 class="food-price"><strike>550</strike>$350<br>
+        <button type="button">Add To Cart</button></h4>
+        <img src="garlic.jpeg" alt="" class="food-img" width="300px">
+        <h4 class="food-title">Garlic chicken</h4>
+        <h4 class="food-price"><strike>350</strike>$300
+        <br>
+        <button type="button">Add To Cart</button></h4>
+        <img src="wings.jpeg" alt="" class="food-img" width="300px">
+        <h4 class="food-title"> chicken wings</h4>
+        <h4 class="food-price"><strike>450</strike>$400<br>
+        <button type="button">Add To Cart</button>
+        </h4>
+        <img src="tikka.jpeg" alt="" class="food-img" width="300px">
+        <h4 class="food-title"> chicken tikka</h4>
+        <h4 class="food-price"><strike>300</strike>$250<br>
+        <button type="button">Add To Cart</button>
+        </h4>
+        <img src="chilli biriyani.jpeg" alt="" class="food-img" width="300px">
+        <h4 class="food-title"> chicken chilli</h4>
+        <h4 class="food-price"><strike>480</strike>$390
+        <br>
+        <button type="button">Add To Cart</button></h4>
+                  <button type="button"> <a href="#home">Home</a></button>
+
+     </center>
+      </div>
+     </section>
+     <section id="service">
+       <div class="boot">
+<h2>Explore</h2>
+          <h2>Service</h2>
+ <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card h-100">
+      <img src="boot1.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">North Indian</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis fugiat pariatur accusantium quam eveniet officia iusto magni vitae non ipsum veritatis laboriosam laborum voluptatibus optio alias quae, ratione voluptate eius?.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 3 mins ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="boot2.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title"> south Indian</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut, quod hic quas temporibus quae non dicta veritatis unde deserunt molestias saepe! Tempora qui illum quaerat voluptas adipisci recusandae deserunt beatae..</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 3 mins ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="boot3.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Italian</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Beatae, laborum, ipsam ipsum cupiditate cumque quae laboriosam quaerat praesentium libero asperiores aspernatur tempora voluptate? Qui tempora iusto placeat illo voluptate numquam..</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 3 mins ago</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<br><br><br><br>
+ <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card h-100">
+      <img src="chilli biriyani.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">North Indian</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis fugiat pariatur accusantium quam eveniet officia iusto magni vitae non ipsum veritatis laboriosam laborum voluptatibus optio alias quae, ratione voluptate eius?.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 3 mins ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="tikka.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title"> south Indian</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut, quod hic quas temporibus quae non dicta veritatis unde deserunt molestias saepe! Tempora qui illum quaerat voluptas adipisci recusandae deserunt beatae..</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 3 mins ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col"> 
+    <div class="card h-100">
+      <img src="wings.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Italian</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Beatae, laborum, ipsam ipsum cupiditate cumque quae laboriosam quaerat praesentium libero asperiores aspernatur tempora voluptate? Qui tempora iusto placeat illo voluptate numquam..</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 3 mins ago</small>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</div><br>
+<center><button type="button"> <a href="#home">Home</a></button></center>
+<br>
+
+</section><br>
+ <form action="">
+<div class="Checklist">
+<h2> choose Payment type</h2>
+ <section id="checklist">
+ <center><button id="pay" type ="button">UPI</button><br><br>
+ <button id="pay" type ="button">Gpay</button><br><br>
+ <button id="pay" type ="button">Cash On Delivery</button></center>
+                 <br><br><br> </div> 
+                 </section>
+                 <center><button type="button"> <a href="#home">Home</a></button></center>
+
+                 <section id="feedback">
+ <h2>FEEDBACK FORM</h2>
+   
+   <center> <Fieldset>
+           <label for="">Name:</label> 
+           <input type="text" placeholder="Enter your name" id="inp1"><br><br>
+           <label for="">Password:</label>
+           <input type="password" id="inp2" ><br><br>
+           <label for="">Email:</label>
+           <input type="text" placeholder="Enter your email" id="inp3"><br><br>
+           <label for="">Age:</label>
+           <input type="number" min="18" max="40" id="inp4"><br><br>
+           <label for="">Gender:</label>
+           <input type="radio">Female
+           <input type="radio">male
+           <input type="radio">others<br><br>
+           <label for="">PnoneNo:</label>
+           <input type="number" id="inp5"><br><br>
+           <label for="">Date&Time:</label>
+           <input type="datetime-local" id="inp7"><br><br>
+           <label for="">Feedback:</label>
+           <textarea name="feedback" placeholder="Enter your feedback here!!" id="inp6"></textarea><br><br>
+           <button type="clear">Clear</button><br><br>
+                 <center><button type="button"> <a href="#home">Home</a></button></center>
+        
+        </form>
+    </Fieldset></center>
+   </section>
+   <section id="contact">
+     <div class="contact">
+      <h2>contact</h2> 
+      <p>+91 987987663</p>
+      <p>dinewithindhu2mail.com</p>
+      <p style="margin-top: 30px; font-size: 10px;">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos aliquid
+        officia quibusdam earum, eius quod ad possimus minima laudantium quia
+        impedit, aperiam molestias a vel quas repellendus. Quo perferendis
+        quibusdam beatae, sit animi temporibus quasi repellendus, quia, fugit
+        qui perspiciatis doloribus iure velit nobis ducimus error mollitia
+        soluta dicta facere quaerat debitis. Provident porro quam aut
+        asperiores. Aut, quam autem, earum vitae aliquid possimus praesentium
+        vero ipsa, maxime pariatur qui.
+      </p>                 <center><button type="button"> <a href="#home">Home</a></button></center>
+
+
+    </div>
+    </section>
+</body>
+</html>
